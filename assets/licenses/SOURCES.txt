@@ -1,0 +1,29 @@
+Leopard Center 1.2.1
+Local, independent implementation for the GP76 Leopard 10UG. No M-Control binary, artwork or patched files are bundled.
+
+Third-party components
+• The desktop, tray and panel use the MSI dragon on the project's original blue tile.
+  Dragon vector from Simple Icons (CC0 1.0). The trademark belongs to Micro-Star International.
+  https://github.com/simple-icons/simple-icons/blob/develop/icons/msi.svg
+  https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md
+  This build is independent and is not published, endorsed or signed by MSI.
+• Microsoft.Web.WebView2 1.0.3967.48, WebView2-LICENSE and WebView2-NOTICE
+• Microsoft System.Management and System.CodeDom 10.0.16, MIT
+  https://github.com/dotnet/runtime/tree/v10.0.16
+• HidSharp 2.6.4, James F. Bellinger, Apache 2.0
+  https://www.nuget.org/packages/HidSharp/2.6.4
+• NAudio.Core and NAudio.Wasapi 2.2.1, Mark Heath, MIT
+  https://github.com/naudio/NAudio/tree/v2.2.1
+• Lucide 0.545.0, ISC and MIT, https://lucide.dev/
+• Static KLC HID group and packet information adapted from Askannz/msi-perkeyrgb, MIT
+  https://github.com/Askannz/msi-perkeyrgb
+• IntelMSR.bin and LpcACPIEC.bin are unmodified signed PawnIO.Modules 0.2.12 blobs.
+  Copyright (C) namazso, LGPL-2.1-or-later. License and matching source archive included.
+  https://github.com/namazso/PawnIO.Modules/releases/tag/0.2.12
+  To replace modules for personal use, substitute compatible signed blobs in the supplied project's assets directory, then rebuild the bridge using build.ps1. The PawnIO driver and native DLL are provided by the local computer and are not redistributed.
+  
+Interoperability references
+• Hardware data layout checked against the local firmware's ACPI table.
+• https://github.com/BeardOverflow/msi-ec/blob/main/msi-ec.c
+• https://github.com/wygodad/ghostdeck/blob/main/docs/TECHNICAL.md
+• https://github.com/Sakura-Lhy0409/M-Control-Releases/releases/tag/v1.4.8

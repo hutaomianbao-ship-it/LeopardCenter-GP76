@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>Leopard.Hardware</AssemblyName>
+    <Product>Leopard Center · GP76 硬件助手</Product>
+    <ApplicationIcon Condition="Exists('../../assets/msi-dragon-blue.ico')">../../assets/msi-dragon-blue.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Management" Version="10.0.16" />
+    <EmbeddedResource Include="../../assets/*.bin" LogicalName="%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

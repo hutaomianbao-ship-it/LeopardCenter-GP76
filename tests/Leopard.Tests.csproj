@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><UseWindowsForms>true</UseWindowsForms></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../src/Bridge/Bridge.csproj" />
+    <ProjectReference Include="../src/Panel/Panel.csproj" />
+  </ItemGroup>
+  <Target Name="UseWinFormsWebView" BeforeTargets="ResolveAssemblyReferences">
+    <ItemGroup><Reference Remove="@(Reference)" Condition="'%(Reference.Filename)'=='Microsoft.Web.WebView2.Wpf'" /></ItemGroup>
+  </Target>
+</Project>

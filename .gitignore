@@ -1,0 +1,10 @@
+research/
+**/bin/
+**/obj/
+**/node_modules/
+build/
+out/
+*.user
+*.zip
+*.log
+!assets/licenses/PawnIO.Modules-0.2.12-src.zip

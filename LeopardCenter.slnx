@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Bridge/Bridge.csproj" />
+    <Project Path="src/Panel/Panel.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Leopard.Tests.csproj" />
+  </Folder>
+</Solution>

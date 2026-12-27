@@ -1,0 +1,2147 @@
+{
+  "model": "GP76 Leopard 10UG",
+  "bios": "E17K2IMS.30F",
+  "ec": "17K2EMS1.104",
+  "note": "本机实际写入与回读样本。转速单位 RPM，功率单位 W。静态灯光仅记录 HID 发送结果。fans 与 fans85 对应两套温区。graphics 记录两次冷启动的已验证结果。设备启动编号只用于对照本机日志。",
+  "samples": {
+    "fans": [
+      {
+        "time": "2026-12-27 05:47:07.216 +08:00",
+        "step": "before-fans",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2892,
+          "gpuRpm": 0,
+          "cpuWatts": 14.8,
+          "mhz": 4300,
+          "cpu": [
+            0,
+            40,
+            49,
+            58,
+            67,
+            76,
+            85
+          ],
+          "gpu": [
+            0,
+            48,
+            56,
+            64,
+            72,
+            79,
+            86
+          ]
+        }
+      },
+      {
+        "time": "2026-12-27 05:47:09.026 +08:00",
+        "step": "fans",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 141,
+          "cpuRpm": 2775,
+          "gpuRpm": 0,
+          "cpuWatts": 22.9,
+          "mhz": 4400,
+          "cpu": [
+            40,
+            50,
+            60,
+            70,
+            78,
+            86,
+            92
+          ],
+          "gpu": [
+            40,
+            53,
+            61,
+            69,
+            77,
+            85,
+            93
+          ]
+        }
+      },
+      {
+        "time": "2026-12-27 05:47:10.306 +08:00",
+        "step": "fans-1",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 141,
+          "cpuRpm": 2909,
+          "gpuRpm": 0,
+          "cpuWatts": 11.2,
+          "mhz": 4400,
+          "cpu": [
+            40,
+            50,
+            60,
+            70,
+            78,
+            86,
+            92
+          ],
+          "gpu": [
+            40,
+            53,
+            61,
+            69,
+            77,
+            85,
+            93
+          ]
+        }
+      },
+      {
+        "time": "2026-12-27 05:47:11.581 +08:00",
+        "step": "fans-2",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 141,
+          "cpuRpm": 3038,
+          "gpuRpm": 0,
+          "cpuWatts": 12.4,
+          "mhz": 4400,
+          "cpu": [
+            40,
+            50,
+            60,
+            70,
+            78,
+            86,
+            92
+          ],
+          "gpu": [
+            40,
+            53,
+            61,
+            69,
+            77,
+            85,
+            93
+          ]
+        }
+      },
+      {
+        "time": "2026-12-27 05:47:12.868 +08:00",
+        "step": "fans-3",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 141,
+          "cpuRpm": 3200,
+          "gpuRpm": 2330,
+          "cpuWatts": 12.4,
+          "mhz": 4200,
+          "cpu": [
+            40,
+            50,
+            60,
+            70,
+            78,
+            86,
+            92
+          ],
+          "gpu": [
+            40,
+            53,
+            61,
+            69,
+            77,
+            85,
+            93
+          ]
+        }
+      },
+      {
+        "time": "2026-12-27 05:47:14.134 +08:00",
+        "step": "fans-4",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 141,
+          "cpuRpm": 3288,
+          "gpuRpm": 2437,
+          "cpuWatts": 13.1,
+          "mhz": 4400,
+          "cpu": [
+            40,
+            50,
+            60,
+            70,
+            78,
+            86,
+            92
+          ],
+          "gpu": [
+            40,
+            53,
+            61,
+            69,
+            77,
+            85,
+            93
+          ]
+        }
+      },
+      {
+        "time": "2026-12-27 05:47:15.448 +08:00",
+        "step": "fans-5",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 141,
+          "cpuRpm": 3478,
+          "gpuRpm": 2424,
+          "cpuWatts": 23.3,
+          "mhz": 4300,
+          "cpu": [
+            40,
+            50,
+            60,
+            70,
+            78,
+            86,
+            92
+          ],
+          "gpu": [
+            40,
+            53,
+            61,
+            69,
+            77,
+            85,
+            93
+          ]
+        }
+      },
+      {
+        "time": "2026-12-27 05:47:16.730 +08:00",
+        "step": "fans-6",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 141,
+          "cpuRpm": 3692,
+          "gpuRpm": 2412,
+          "cpuWatts": 21.6,
+          "mhz": 4400,
+          "cpu": [
+            40,
+            50,
+            60,
+            70,
+            78,
+            86,
+            92
+          ],
+          "gpu": [
+            40,
+            53,
+            61,
+            69,
+            77,
+            85,
+            93
+          ]
+        }
+      },
+      {
+        "time": "2026-12-27 05:47:19.485 +08:00",
+        "step": "restore-fans",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 4068,
+          "gpuRpm": 2388,
+          "cpuWatts": 18.1,
+          "mhz": 4300,
+          "cpu": [
+            0,
+            40,
+            49,
+            58,
+            67,
+            76,
+            85
+          ],
+          "gpu": [
+            0,
+            48,
+            56,
+            64,
+            72,
+            79,
+            86
+          ]
+        }
+      },
+      {
+        "time": "2026-12-27 05:47:21.338 +08:00",
+        "step": "verify-fans",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 3934,
+          "gpuRpm": 2376,
+          "cpuWatts": 12,
+          "mhz": 4500,
+          "cpu": [
+            0,
+            40,
+            49,
+            58,
+            67,
+            76,
+            85
+          ],
+          "gpu": [
+            0,
+            48,
+            56,
+            64,
+            72,
+            79,
+            86
+          ]
+        }
+      },
+      {
+        "time": "2026-12-27 05:47:22.883 +08:00",
+        "step": "final",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 3871,
+          "gpuRpm": 2254,
+          "cpuWatts": 11.2,
+          "mhz": 4400,
+          "cpu": [
+            0,
+            40,
+            49,
+            58,
+            67,
+            76,
+            85
+          ],
+          "gpu": [
+            0,
+            48,
+            56,
+            64,
+            72,
+            79,
+            86
+          ]
+        }
+      }
+    ],
+    "boost": [
+      {
+        "time": "2026-12-27 05:48:00.404 +08:00",
+        "step": "before-boost",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2400,
+          "gpuRpm": 0,
+          "cpuWatts": 16.9,
+          "mhz": 4000,
+          "cpu": [
+            0,
+            40,
+            49,
+            58,
+            67,
+            76,
+            85
+          ],
+          "gpu": [
+            0,
+            48,
+            56,
+            64,
+            72,
+            79,
+            86
+          ]
+        }
+      },
+      {
+        "time": "2026-12-27 05:48:02.128 +08:00",
+        "step": "boost",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 141,
+          "cpuRpm": 2526,
+          "gpuRpm": 0,
+          "cpuWatts": 21.4,
+          "mhz": 4500,
+          "cpu": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "gpu": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ]
+        }
+      },
+      {
+        "time": "2026-12-27 05:48:03.432 +08:00",
+        "step": "boost-1",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 141,
+          "cpuRpm": 2712,
+          "gpuRpm": 0,
+          "cpuWatts": 13,
+          "mhz": 4300,
+          "cpu": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "gpu": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ]
+        }
+      },
+      {
+        "time": "2026-12-27 05:48:04.715 +08:00",
+        "step": "boost-2",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 141,
+          "cpuRpm": 2874,
+          "gpuRpm": 0,
+          "cpuWatts": 11.5,
+          "mhz": 4400,
+          "cpu": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "gpu": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ]
+        }
+      },
+      {
+        "time": "2026-12-27 05:48:06.007 +08:00",
+        "step": "boost-3",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 141,
+          "cpuRpm": 3057,
+          "gpuRpm": 2388,
+          "cpuWatts": 11.5,
+          "mhz": 4300,
+          "cpu": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "gpu": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ]
+        }
+      },
+      {
+        "time": "2026-12-27 05:48:07.281 +08:00",
+        "step": "boost-4",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 141,
+          "cpuRpm": 3179,
+          "gpuRpm": 2513,
+          "cpuWatts": 12.9,
+          "mhz": 4500,
+          "cpu": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "gpu": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ]
+        }
+      },
+      {
+        "time": "2026-12-27 05:48:08.555 +08:00",
+        "step": "boost-5",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 141,
+          "cpuRpm": 3310,
+          "gpuRpm": 2652,
+          "cpuWatts": 11.1,
+          "mhz": 4400,
+          "cpu": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "gpu": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ]
+        }
+      },
+      {
+        "time": "2026-12-27 05:48:09.851 +08:00",
+        "step": "boost-6",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 141,
+          "cpuRpm": 3453,
+          "gpuRpm": 2791,
+          "cpuWatts": 26.3,
+          "mhz": 4400,
+          "cpu": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "gpu": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ]
+        }
+      },
+      {
+        "time": "2026-12-27 05:48:12.596 +08:00",
+        "step": "restore-boost",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 3902,
+          "gpuRpm": 3478,
+          "cpuWatts": 17.7,
+          "mhz": 4300,
+          "cpu": [
+            0,
+            40,
+            49,
+            58,
+            67,
+            76,
+            85
+          ],
+          "gpu": [
+            0,
+            48,
+            56,
+            64,
+            72,
+            79,
+            86
+          ]
+        }
+      },
+      {
+        "time": "2026-12-27 05:48:14.464 +08:00",
+        "step": "verify-boost",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 3721,
+          "gpuRpm": 3478,
+          "cpuWatts": 11.1,
+          "mhz": 4400,
+          "cpu": [
+            0,
+            40,
+            49,
+            58,
+            67,
+            76,
+            85
+          ],
+          "gpu": [
+            0,
+            48,
+            56,
+            64,
+            72,
+            79,
+            86
+          ]
+        }
+      },
+      {
+        "time": "2026-12-27 05:48:16.021 +08:00",
+        "step": "final",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 3609,
+          "gpuRpm": 3357,
+          "cpuWatts": 12.1,
+          "mhz": 4400,
+          "cpu": [
+            0,
+            40,
+            49,
+            58,
+            67,
+            76,
+            85
+          ],
+          "gpu": [
+            0,
+            48,
+            56,
+            64,
+            72,
+            79,
+            86
+          ]
+        }
+      }
+    ],
+    "modes": [
+      {
+        "time": "2026-12-27 05:45:58.220 +08:00",
+        "step": "before-balanced",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2437,
+          "gpuRpm": 0,
+          "cpuWatts": 12.4,
+          "mhz": 4400
+        }
+      },
+      {
+        "time": "2026-12-27 05:45:59.168 +08:00",
+        "step": "balanced",
+        "value": {
+          "profile": "balanced",
+          "shift": 193,
+          "fan": 13,
+          "cpuRpm": 2526,
+          "gpuRpm": 0,
+          "cpuWatts": 21.9,
+          "mhz": 4400
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:00.460 +08:00",
+        "step": "balanced-1",
+        "value": {
+          "profile": "balanced",
+          "shift": 193,
+          "fan": 13,
+          "cpuRpm": 2526,
+          "gpuRpm": 0,
+          "cpuWatts": 10.4,
+          "mhz": 4400
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:01.736 +08:00",
+        "step": "balanced-2",
+        "value": {
+          "profile": "balanced",
+          "shift": 193,
+          "fan": 13,
+          "cpuRpm": 2513,
+          "gpuRpm": 0,
+          "cpuWatts": 13,
+          "mhz": 4400
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:03.011 +08:00",
+        "step": "balanced-3",
+        "value": {
+          "profile": "balanced",
+          "shift": 193,
+          "fan": 13,
+          "cpuRpm": 2526,
+          "gpuRpm": 0,
+          "cpuWatts": 13.3,
+          "mhz": 4400
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:04.814 +08:00",
+        "step": "restore-balanced",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2487,
+          "gpuRpm": 0,
+          "cpuWatts": 17.9,
+          "mhz": 4300
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:06.674 +08:00",
+        "step": "verify-balanced",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2526,
+          "gpuRpm": 0,
+          "cpuWatts": 15,
+          "mhz": 4500
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:07.690 +08:00",
+        "step": "before-eco",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2487,
+          "gpuRpm": 0,
+          "cpuWatts": 11.8,
+          "mhz": 4400
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:08.762 +08:00",
+        "step": "eco",
+        "value": {
+          "profile": "eco",
+          "shift": 194,
+          "fan": 13,
+          "cpuRpm": 2474,
+          "gpuRpm": 0,
+          "cpuWatts": 10.4,
+          "mhz": 1000
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:10.151 +08:00",
+        "step": "eco-1",
+        "value": {
+          "profile": "eco",
+          "shift": 194,
+          "fan": 13,
+          "cpuRpm": 2474,
+          "gpuRpm": 0,
+          "cpuWatts": 7,
+          "mhz": 2000
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:11.507 +08:00",
+        "step": "eco-2",
+        "value": {
+          "profile": "eco",
+          "shift": 194,
+          "fan": 13,
+          "cpuRpm": 2462,
+          "gpuRpm": 0,
+          "cpuWatts": 6.7,
+          "mhz": 1900
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:12.866 +08:00",
+        "step": "eco-3",
+        "value": {
+          "profile": "eco",
+          "shift": 194,
+          "fan": 13,
+          "cpuRpm": 2474,
+          "gpuRpm": 0,
+          "cpuWatts": 6.6,
+          "mhz": 1200
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:14.826 +08:00",
+        "step": "restore-eco",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2365,
+          "gpuRpm": 0,
+          "cpuWatts": 6.5,
+          "mhz": 1900
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:16.708 +08:00",
+        "step": "verify-eco",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2412,
+          "gpuRpm": 0,
+          "cpuWatts": 6.4,
+          "mhz": 1500
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:17.748 +08:00",
+        "step": "before-quiet",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2412,
+          "gpuRpm": 0,
+          "cpuWatts": 6.3,
+          "mhz": 2300
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:18.899 +08:00",
+        "step": "quiet",
+        "value": {
+          "profile": "quiet",
+          "shift": 193,
+          "fan": 29,
+          "cpuRpm": 2424,
+          "gpuRpm": 0,
+          "cpuWatts": 6.9,
+          "mhz": 2000
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:20.284 +08:00",
+        "step": "quiet-1",
+        "value": {
+          "profile": "quiet",
+          "shift": 193,
+          "fan": 29,
+          "cpuRpm": 2365,
+          "gpuRpm": 0,
+          "cpuWatts": 6.6,
+          "mhz": 2200
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:21.604 +08:00",
+        "step": "quiet-2",
+        "value": {
+          "profile": "quiet",
+          "shift": 193,
+          "fan": 29,
+          "cpuRpm": 2412,
+          "gpuRpm": 0,
+          "cpuWatts": 6.4,
+          "mhz": 1700
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:22.978 +08:00",
+        "step": "quiet-3",
+        "value": {
+          "profile": "quiet",
+          "shift": 193,
+          "fan": 29,
+          "cpuRpm": 2353,
+          "gpuRpm": 0,
+          "cpuWatts": 6.5,
+          "mhz": 1500
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:25.164 +08:00",
+        "step": "restore-quiet",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2388,
+          "gpuRpm": 0,
+          "cpuWatts": 6.7,
+          "mhz": 1700
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:27.058 +08:00",
+        "step": "verify-quiet",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2437,
+          "gpuRpm": 0,
+          "cpuWatts": 6.8,
+          "mhz": 2600
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:28.153 +08:00",
+        "step": "before-turbo",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2365,
+          "gpuRpm": 0,
+          "cpuWatts": 6.3,
+          "mhz": 800
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:29.204 +08:00",
+        "step": "turbo",
+        "value": {
+          "profile": "turbo",
+          "shift": 196,
+          "fan": 13,
+          "cpuRpm": 2437,
+          "gpuRpm": 0,
+          "cpuWatts": 16.5,
+          "mhz": 4400
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:30.509 +08:00",
+        "step": "turbo-1",
+        "value": {
+          "profile": "turbo",
+          "shift": 196,
+          "fan": 13,
+          "cpuRpm": 2376,
+          "gpuRpm": 0,
+          "cpuWatts": 11.4,
+          "mhz": 4300
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:31.789 +08:00",
+        "step": "turbo-2",
+        "value": {
+          "profile": "turbo",
+          "shift": 196,
+          "fan": 13,
+          "cpuRpm": 2400,
+          "gpuRpm": 0,
+          "cpuWatts": 14.1,
+          "mhz": 4400
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:33.072 +08:00",
+        "step": "turbo-3",
+        "value": {
+          "profile": "turbo",
+          "shift": 196,
+          "fan": 13,
+          "cpuRpm": 2412,
+          "gpuRpm": 0,
+          "cpuWatts": 12.7,
+          "mhz": 4500
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:34.856 +08:00",
+        "step": "restore-turbo",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2424,
+          "gpuRpm": 0,
+          "cpuWatts": 15,
+          "mhz": 4300
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:36.716 +08:00",
+        "step": "verify-turbo",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2424,
+          "gpuRpm": 0,
+          "cpuWatts": 10.5,
+          "mhz": 4400
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:38.268 +08:00",
+        "step": "final",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2388,
+          "gpuRpm": 0,
+          "cpuWatts": 11.3,
+          "mhz": 4500
+        }
+      }
+    ],
+    "caps": [
+      {
+        "time": "2026-12-27 06:02:13.783 +08:00",
+        "step": "original-cpu-limits",
+        "value": {
+          "msr": "0042864000DF8640",
+          "units": "00000000000A0E03"
+        }
+      },
+      {
+        "time": "2026-12-27 06:02:15.346 +08:00",
+        "step": "set-35",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2412,
+          "gpuRpm": 0,
+          "cpuWatts": 14.8,
+          "mhz": 4400,
+          "pl1": 35,
+          "pl2": 45
+        }
+      },
+      {
+        "time": "2026-12-27 06:02:16.602 +08:00",
+        "step": "confirm-35-1",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2474,
+          "gpuRpm": 0,
+          "cpuWatts": 12.4,
+          "mhz": 4400,
+          "pl1": 35,
+          "pl2": 45
+        }
+      },
+      {
+        "time": "2026-12-27 06:02:17.880 +08:00",
+        "step": "confirm-35-2",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2595,
+          "gpuRpm": 0,
+          "cpuWatts": 13.3,
+          "mhz": 4400,
+          "pl1": 35,
+          "pl2": 45
+        }
+      },
+      {
+        "time": "2026-12-27 06:02:19.190 +08:00",
+        "step": "confirm-35-3",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2540,
+          "gpuRpm": 0,
+          "cpuWatts": 26.5,
+          "mhz": 4300,
+          "pl1": 35,
+          "pl2": 45
+        }
+      },
+      {
+        "time": "2026-12-27 06:02:20.646 +08:00",
+        "step": "reset-cap",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2474,
+          "gpuRpm": 0,
+          "cpuWatts": 18.3,
+          "mhz": 4300,
+          "pl1": 200,
+          "pl2": 200
+        }
+      },
+      {
+        "time": "2026-12-27 06:02:21.656 +08:00",
+        "step": "cpu-limit-restore-read",
+        "value": "0042864000DF8640"
+      },
+      {
+        "time": "2026-12-27 06:02:23.219 +08:00",
+        "step": "set-45",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2697,
+          "gpuRpm": 0,
+          "cpuWatts": 13.2,
+          "mhz": 4400,
+          "pl1": 45,
+          "pl2": 60
+        }
+      },
+      {
+        "time": "2026-12-27 06:02:24.494 +08:00",
+        "step": "confirm-45-1",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2652,
+          "gpuRpm": 0,
+          "cpuWatts": 12,
+          "mhz": 4400,
+          "pl1": 45,
+          "pl2": 60
+        }
+      },
+      {
+        "time": "2026-12-27 06:02:25.789 +08:00",
+        "step": "confirm-45-2",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2609,
+          "gpuRpm": 0,
+          "cpuWatts": 13,
+          "mhz": 4500,
+          "pl1": 45,
+          "pl2": 60
+        }
+      },
+      {
+        "time": "2026-12-27 06:02:27.084 +08:00",
+        "step": "confirm-45-3",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2567,
+          "gpuRpm": 0,
+          "cpuWatts": 14.5,
+          "mhz": 4300,
+          "pl1": 45,
+          "pl2": 60
+        }
+      },
+      {
+        "time": "2026-12-27 06:02:28.554 +08:00",
+        "step": "reset-cap",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2487,
+          "gpuRpm": 0,
+          "cpuWatts": 11.3,
+          "mhz": 4300,
+          "pl1": 200,
+          "pl2": 200
+        }
+      },
+      {
+        "time": "2026-12-27 06:02:29.556 +08:00",
+        "step": "cpu-limit-restore-read",
+        "value": "0042864000DF8640"
+      },
+      {
+        "time": "2026-12-27 06:02:31.105 +08:00",
+        "step": "final",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2424,
+          "gpuRpm": 0,
+          "cpuWatts": 13,
+          "mhz": 4400,
+          "pl1": 200,
+          "pl2": 200
+        }
+      }
+    ],
+    "charge": [
+      {
+        "time": "2026-12-27 06:07:02.043 +08:00",
+        "step": "original-limit",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2487,
+          "gpuRpm": 0,
+          "cpuWatts": 21.8,
+          "mhz": 4400,
+          "limit": 100
+        }
+      },
+      {
+        "time": "2026-12-27 06:07:03.928 +08:00",
+        "step": "limit80",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2727,
+          "gpuRpm": 0,
+          "cpuWatts": 14.8,
+          "mhz": 4400,
+          "limit": 80
+        }
+      },
+      {
+        "time": "2026-12-27 06:07:05.981 +08:00",
+        "step": "verify80",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2697,
+          "gpuRpm": 0,
+          "cpuWatts": 13.8,
+          "mhz": 4400,
+          "limit": 80
+        }
+      },
+      {
+        "time": "2026-12-27 06:07:07.750 +08:00",
+        "step": "restore-limit",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2791,
+          "gpuRpm": 0,
+          "cpuWatts": 13.5,
+          "mhz": 4400,
+          "limit": 100
+        }
+      },
+      {
+        "time": "2026-12-27 06:07:09.912 +08:00",
+        "step": "verify-original",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2623,
+          "gpuRpm": 0,
+          "cpuWatts": 18.7,
+          "mhz": 4300,
+          "limit": 100
+        }
+      },
+      {
+        "time": "2026-12-27 06:07:11.501 +08:00",
+        "step": "final",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2581,
+          "gpuRpm": 0,
+          "cpuWatts": 14.4,
+          "mhz": 4300,
+          "limit": 100
+        }
+      }
+    ],
+    "power": [
+      {
+        "time": "2026-12-27 05:46:50.684 +08:00",
+        "step": "original",
+        "value": {
+          "old": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+          "original": 81
+        }
+      },
+      {
+        "time": "2026-12-27 05:46:53.495 +08:00",
+        "step": "balanced",
+        "value": "381b4222-f694-41f0-9685-ff5bb260df2e"
+      },
+      {
+        "time": "2026-12-27 05:46:55.352 +08:00",
+        "step": "restored",
+        "value": {
+          "active": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+          "brightness": 81
+        }
+      }
+    ],
+    "light": [
+      {
+        "time": "2026-12-27 05:45:11.887 +08:00",
+        "step": "baseline-from-backup",
+        "value": {
+          "active": "off",
+          "color": "#D23D1D",
+          "at": "2026-12-26T11:52:33.3297313Z"
+        }
+      },
+      {
+        "time": "2026-12-27 05:45:12.024 +08:00",
+        "step": "steady-sent",
+        "value": {
+          "color": "#D23D1D",
+          "scale": 35,
+          "reports": 4,
+          "commit": true
+        }
+      },
+      {
+        "time": "2026-12-27 05:45:15.666 +08:00",
+        "step": "off-sent",
+        "value": {
+          "reports": 4,
+          "commit": true
+        }
+      },
+      {
+        "time": "2026-12-27 05:45:16.183 +08:00",
+        "step": "KLC-present",
+        "value": null
+      }
+    ],
+    "fans85": [
+      {
+        "time": "2026-12-27 06:40:03.513 +08:00",
+        "step": "baseline",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2474,
+          "gpuRpm": 0,
+          "cpuT": [
+            0,
+            50,
+            57,
+            64,
+            71,
+            78,
+            85
+          ],
+          "gpuT": [
+            0,
+            55,
+            60,
+            65,
+            70,
+            75,
+            80
+          ],
+          "cpu": [
+            0,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "gpu": [
+            0,
+            48,
+            56,
+            64,
+            72,
+            79,
+            86
+          ],
+          "route": "hybrid"
+        }
+      },
+      {
+        "time": "2026-12-27 06:40:04.963 +08:00",
+        "step": "stable",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2365,
+          "gpuRpm": 0,
+          "cpuT": [
+            0,
+            50,
+            57,
+            64,
+            71,
+            78,
+            85
+          ],
+          "gpuT": [
+            0,
+            55,
+            60,
+            65,
+            70,
+            75,
+            80
+          ],
+          "cpu": [
+            0,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "gpu": [
+            0,
+            48,
+            56,
+            64,
+            72,
+            79,
+            86
+          ],
+          "route": "hybrid"
+        }
+      },
+      {
+        "time": "2026-12-27 06:40:05.988 +08:00",
+        "step": "before-fans",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 2609,
+          "gpuRpm": 0,
+          "cpuT": [
+            0,
+            50,
+            57,
+            64,
+            71,
+            78,
+            85
+          ],
+          "gpuT": [
+            0,
+            55,
+            60,
+            65,
+            70,
+            75,
+            80
+          ],
+          "cpu": [
+            0,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "gpu": [
+            0,
+            48,
+            56,
+            64,
+            72,
+            79,
+            86
+          ],
+          "route": "hybrid"
+        }
+      },
+      {
+        "time": "2026-12-27 06:40:07.638 +08:00",
+        "step": "fans",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 141,
+          "cpuRpm": 2791,
+          "gpuRpm": 0,
+          "cpuT": [
+            0,
+            50,
+            57,
+            64,
+            71,
+            78,
+            85
+          ],
+          "gpuT": [
+            0,
+            55,
+            60,
+            65,
+            70,
+            75,
+            80
+          ],
+          "cpu": [
+            40,
+            50,
+            60,
+            70,
+            78,
+            86,
+            92
+          ],
+          "gpu": [
+            40,
+            53,
+            61,
+            69,
+            77,
+            85,
+            93
+          ],
+          "route": "hybrid"
+        }
+      },
+      {
+        "time": "2026-12-27 06:40:08.931 +08:00",
+        "step": "fans-1",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 141,
+          "cpuRpm": 3117,
+          "gpuRpm": 0,
+          "cpuT": [
+            0,
+            50,
+            57,
+            64,
+            71,
+            78,
+            85
+          ],
+          "gpuT": [
+            0,
+            55,
+            60,
+            65,
+            70,
+            75,
+            80
+          ],
+          "cpu": [
+            40,
+            50,
+            60,
+            70,
+            78,
+            86,
+            92
+          ],
+          "gpu": [
+            40,
+            53,
+            61,
+            69,
+            77,
+            85,
+            93
+          ],
+          "route": "hybrid"
+        }
+      },
+      {
+        "time": "2026-12-27 06:40:10.214 +08:00",
+        "step": "fans-2",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 141,
+          "cpuRpm": 3357,
+          "gpuRpm": 0,
+          "cpuT": [
+            0,
+            50,
+            57,
+            64,
+            71,
+            78,
+            85
+          ],
+          "gpuT": [
+            0,
+            55,
+            60,
+            65,
+            70,
+            75,
+            80
+          ],
+          "cpu": [
+            40,
+            50,
+            60,
+            70,
+            78,
+            86,
+            92
+          ],
+          "gpu": [
+            40,
+            53,
+            61,
+            69,
+            77,
+            85,
+            93
+          ],
+          "route": "hybrid"
+        }
+      },
+      {
+        "time": "2026-12-27 06:40:11.520 +08:00",
+        "step": "fans-3",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 141,
+          "cpuRpm": 3478,
+          "gpuRpm": 2341,
+          "cpuT": [
+            0,
+            50,
+            57,
+            64,
+            71,
+            78,
+            85
+          ],
+          "gpuT": [
+            0,
+            55,
+            60,
+            65,
+            70,
+            75,
+            80
+          ],
+          "cpu": [
+            40,
+            50,
+            60,
+            70,
+            78,
+            86,
+            92
+          ],
+          "gpu": [
+            40,
+            53,
+            61,
+            69,
+            77,
+            85,
+            93
+          ],
+          "route": "hybrid"
+        }
+      },
+      {
+        "time": "2026-12-27 06:40:12.824 +08:00",
+        "step": "fans-4",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 141,
+          "cpuRpm": 3609,
+          "gpuRpm": 2400,
+          "cpuT": [
+            0,
+            50,
+            57,
+            64,
+            71,
+            78,
+            85
+          ],
+          "gpuT": [
+            0,
+            55,
+            60,
+            65,
+            70,
+            75,
+            80
+          ],
+          "cpu": [
+            40,
+            50,
+            60,
+            70,
+            78,
+            86,
+            92
+          ],
+          "gpu": [
+            40,
+            53,
+            61,
+            69,
+            77,
+            85,
+            93
+          ],
+          "route": "hybrid"
+        }
+      },
+      {
+        "time": "2026-12-27 06:40:14.119 +08:00",
+        "step": "fans-5",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 141,
+          "cpuRpm": 3750,
+          "gpuRpm": 2424,
+          "cpuT": [
+            0,
+            50,
+            57,
+            64,
+            71,
+            78,
+            85
+          ],
+          "gpuT": [
+            0,
+            55,
+            60,
+            65,
+            70,
+            75,
+            80
+          ],
+          "cpu": [
+            40,
+            50,
+            60,
+            70,
+            78,
+            86,
+            92
+          ],
+          "gpu": [
+            40,
+            53,
+            61,
+            69,
+            77,
+            85,
+            93
+          ],
+          "route": "hybrid"
+        }
+      },
+      {
+        "time": "2026-12-27 06:40:15.405 +08:00",
+        "step": "fans-6",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 141,
+          "cpuRpm": 3871,
+          "gpuRpm": 2412,
+          "cpuT": [
+            0,
+            50,
+            57,
+            64,
+            71,
+            78,
+            85
+          ],
+          "gpuT": [
+            0,
+            55,
+            60,
+            65,
+            70,
+            75,
+            80
+          ],
+          "cpu": [
+            40,
+            50,
+            60,
+            70,
+            78,
+            86,
+            92
+          ],
+          "gpu": [
+            40,
+            53,
+            61,
+            69,
+            77,
+            85,
+            93
+          ],
+          "route": "hybrid"
+        }
+      },
+      {
+        "time": "2026-12-27 06:40:18.049 +08:00",
+        "step": "restore-fans",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 4034,
+          "gpuRpm": 2400,
+          "cpuT": [
+            0,
+            50,
+            57,
+            64,
+            71,
+            78,
+            85
+          ],
+          "gpuT": [
+            0,
+            55,
+            60,
+            65,
+            70,
+            75,
+            80
+          ],
+          "cpu": [
+            0,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "gpu": [
+            0,
+            48,
+            56,
+            64,
+            72,
+            79,
+            86
+          ],
+          "route": "hybrid"
+        }
+      },
+      {
+        "time": "2026-12-27 06:40:19.886 +08:00",
+        "step": "verify-fans",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 3840,
+          "gpuRpm": 2319,
+          "cpuT": [
+            0,
+            50,
+            57,
+            64,
+            71,
+            78,
+            85
+          ],
+          "gpuT": [
+            0,
+            55,
+            60,
+            65,
+            70,
+            75,
+            80
+          ],
+          "cpu": [
+            0,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "gpu": [
+            0,
+            48,
+            56,
+            64,
+            72,
+            79,
+            86
+          ],
+          "route": "hybrid"
+        }
+      },
+      {
+        "time": "2026-12-27 06:40:21.428 +08:00",
+        "step": "final",
+        "value": {
+          "profile": "bios",
+          "shift": 128,
+          "fan": 13,
+          "cpuRpm": 3692,
+          "gpuRpm": 2233,
+          "cpuT": [
+            0,
+            50,
+            57,
+            64,
+            71,
+            78,
+            85
+          ],
+          "gpuT": [
+            0,
+            55,
+            60,
+            65,
+            70,
+            75,
+            80
+          ],
+          "cpu": [
+            0,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "gpu": [
+            0,
+            48,
+            56,
+            64,
+            72,
+            79,
+            86
+          ],
+          "route": "hybrid"
+        }
+      }
+    ],
+    "graphics": [
+      {
+        "phase": "outbound",
+        "beforeBoot": 568,
+        "afterBoot": 569,
+        "source": "direct",
+        "target": "hybrid",
+        "request": 2,
+        "wake": 2,
+        "adapter": "Intel(R) UHD Graphics",
+        "monitor": "CMN176E",
+        "hz": 144,
+        "brightness": 81,
+        "firmwareRoute": "hybrid",
+        "idle": true,
+        "chargeLimit": 100,
+        "afterMode": "bios",
+        "cpuPower": [
+          200,
+          200
+        ],
+        "observedAt": "2026-12-27 06:39:41.263 +08:00",
+        "accepted": true,
+        "passed": true,
+        "observed": "hybrid",
+        "verifiedAt": "2026-12-27 06:43:14.396 +08:00",
+        "device0": 27,
+        "device1": 75,
+        "afterRequest": 0,
+        "afterWake": 0
+      },
+      {
+        "phase": "return",
+        "beforeBoot": 569,
+        "afterBoot": 570,
+        "tripStart": 568,
+        "source": "hybrid",
+        "target": "direct",
+        "request": 6,
+        "wake": 2,
+        "requestedAt": "2026-12-27 07:15:14.339 +08:00",
+        "recoveredAt": "2026-12-27 07:31:43.793 +08:00",
+        "verifiedAt": "2026-12-27 07:33:36.981 +08:00",
+        "accepted": true,
+        "passed": true,
+        "observed": "direct",
+        "adapter": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "monitor": "CMN176E",
+        "width": 1920,
+        "height": 1080,
+        "hz": 144,
+        "brightness": 81,
+        "firmwareRoute": "direct",
+        "device0": 91,
+        "device1": 75,
+        "afterRequest": 0,
+        "afterWake": 0,
+        "idle": true,
+        "registeredRestart": true,
+        "chargeLimit": 100,
+        "chargeReadAt": "2026-12-27 07:36:42 +08:00",
+        "afterMode": "bios",
+        "cpuPower": [
+          200,
+          200
+        ],
+        "observedAt": "2026-12-27 07:38:18.472 +08:00"
+      }
+    ],
+    "frontPanel": {
+      "boot": 570,
+      "before": "bios",
+      "beforeShift": 128,
+      "appliedAt": "2026-12-27 07:34:50 +08:00",
+      "after": "turbo",
+      "afterShift": 196,
+      "fan": 13,
+      "windowsPlan": "高性能",
+      "cpuT": [
+        0,
+        50,
+        57,
+        64,
+        71,
+        78,
+        85
+      ],
+      "cpu": [
+        0,
+        40,
+        48,
+        56,
+        64,
+        72,
+        80
+      ],
+      "gpuT": [
+        0,
+        55,
+        60,
+        65,
+        70,
+        75,
+        80
+      ],
+      "gpu": [
+        0,
+        48,
+        56,
+        64,
+        72,
+        79,
+        86
+      ],
+      "uiLabel": "当前 · 高性能",
+      "activeClick": "当前已是高性能模式",
+      "cancelledOtherProfile": true,
+      "cancelledSwitchToHybrid": true,
+      "observedAt": "2026-12-27 07:38:18.472 +08:00"
+    }
+  }
+}
